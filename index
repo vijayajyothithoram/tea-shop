@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" crossorigin="anonymous" async="" src="./TeaLeaf - Premium Tea &amp; Production_files/array.js.download"></script><script src="./TeaLeaf - Premium Tea &amp; Production_files/e.js.download"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeaLeaf - Premium Tea &amp; Production</title>
+<script src="./TeaLeaf - Premium Tea &amp; Production_files/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#2d5016',
+secondary: '#8fbc8f'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./TeaLeaf - Premium Tea &amp; Production_files/css2" rel="stylesheet">
+<link href="./TeaLeaf - Premium Tea &amp; Production_files/remixicon.min.css" rel="stylesheet">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.16 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-4{bottom:-1rem}.-right-1{right:-0.25rem}.-top-1{top:-0.25rem}.left-1\/2{left:50%}.left-3{left:0.75rem}.top-0{top:0px}.top-1\/2{top:50%}.right-4{right:1rem}.top-4{top:1rem}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-4{margin-top:1rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1 / 1}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-4{height:1rem}.h-48{height:12rem}.h-5{height:1.25rem}.h-64{height:16rem}.h-full{height:100%}.h-screen{height:100vh}.h-6{height:1.5rem}.h-8{height:2rem}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-64{width:16rem}.w-full{width:100%}.w-6{width:1.5rem}.w-8{width:2rem}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-4xl{max-width:56rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-8{gap:2rem}.gap-4{gap:1rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.whitespace-nowrap{white-space:nowrap}.\!rounded-button{border-radius:8px !important}.rounded{border-radius:8px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:16px}.rounded-xl{border-radius:20px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-none{border-style:none}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(45 80 22 / var(--tw-bg-opacity, 1))}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(143 188 143 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-white\/90{--tw-gradient-from:rgb(255 255 255 / 0.9) var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-white\/60{--tw-gradient-to:rgb(255 255 255 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(255 255 255 / 0.6) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.object-top{object-position:top}.p-1{padding:0.25rem}.p-6{padding:1.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pl-10{padding-left:2.5rem}.pr-4{padding-right:1rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.font-\[\'Pacifico\'\]{font-family:'Pacifico'}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(45 80 22 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-secondary{--tw-text-opacity:1;color:rgb(143 188 143 / var(--tw-text-opacity, 1))}.text-white\/70{color:rgb(255 255 255 / 0.7)}.text-white\/90{color:rgb(255 255 255 / 0.9)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-shadow{transition-property:box-shadow;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-primary\/90:hover{background-color:rgb(45 80 22 / 0.9)}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(45 80 22 / var(--tw-text-opacity, 1))}.hover\:text-secondary:hover{--tw-text-opacity:1;color:rgb(143 188 143 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-transparent:focus{border-color:transparent}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-primary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(45 80 22 / var(--tw-ring-opacity, 1))}.focus\:ring-white:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(255 255 255 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:mt-0{margin-top:0px}.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style><link type="image/png" rel="icon" href="https://public.readdy.ai/gen_page/readdy-logo.png"><link rel="stylesheet" href="./TeaLeaf - Premium Tea &amp; Production_files/css2(1)"></head>
+<body class="bg-white">
+<!-- Header -->
+<header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center">
+<div class="font-[&#39;Pacifico&#39;] text-2xl text-primary">TeaLeaf</div>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+<a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-700 hover:text-primary transition-colors">Products</a>
+<a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-700 hover:text-primary transition-colors">About Us</a>
+<a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+</nav>
+<div class="flex items-center space-x-4">
+<div class="relative">
+<input type="text" placeholder="Search teas..." class="w-64 pl-10 pr-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+<i class="ri-search-line text-gray-400 text-sm"></i>
+</div>
+</div>
+<button class="relative w-10 h-10 flex items-center justify-center">
+<i class="ri-shopping-cart-line text-gray-700 text-xl"></i>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden" style="background-image: url(&#39;https://readdy.ai/api/search-image?query=premium%20tea%20plantation%20with%20lush%20green%20tea%20leaves%20in%20morning%20sunlight%2C%20elegant%20tea%20ceremony%20setup%20with%20traditional%20teapots%20and%20cups%2C%20serene%20mountain%20landscape%20background%2C%20soft%20natural%20lighting%2C%20minimalist%20composition%20with%20left%20side%20having%20subtle%20gradient%20overlay%20for%20text%20readability%2C%20high%20quality%20photography%2C%20peaceful%20atmosphere&amp;width=1920&amp;height=1080&amp;seq=hero001&amp;orientation=landscape&#39;); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/60 to-transparent"></div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-2xl">
+<h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">Premium Tea from Garden to Cup</h1>
+<p class="text-xl text-gray-700 mb-8 leading-relaxed">Experience the finest selection of handpicked teas, carefully cultivated and processed with traditional methods to deliver exceptional quality and authentic flavors.</p>
+<button class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">Shop Now</button>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Tea Collection</h2>
+<p class="text-xl text-gray-600 max-w-2xl mx-auto">Discover our carefully curated selection of premium teas from renowned tea gardens around the world</p>
+</div>
+<div class="flex justify-center mb-12">
+<div class="flex bg-white rounded-lg p-1 shadow-sm">
+<button class="px-6 py-2 rounded whitespace-nowrap !rounded-button text-gray-600">All Teas</button>
+<button class="px-6 py-2 rounded hover:text-primary whitespace-nowrap !rounded-button text-gray-600">Green Tea</button>
+<button class="px-6 py-2 rounded hover:text-primary whitespace-nowrap !rounded-button text-gray-600">Black Tea</button>
+<button class="px-6 py-2 rounded hover:text-primary whitespace-nowrap !rounded-button text-gray-600">Herbal Tea</button>
+<button class="px-6 py-2 rounded hover:text-primary whitespace-nowrap !rounded-button bg-primary text-white">Oolong Tea</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+<div class="aspect-square overflow-hidden">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image" alt="Dragon Well Green Tea" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Dragon Well Green Tea</h3>
+<p class="text-gray-600 mb-4">Delicate and refreshing with a subtle sweetness and smooth finish. Harvested from the hills of Hangzhou.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-primary">$24.99</span>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Add to Cart</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+<div class="aspect-square overflow-hidden">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(1)" alt="Earl Grey Black Tea" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Earl Grey Black Tea</h3>
+<p class="text-gray-600 mb-4">Classic blend with bergamot oil and cornflower petals. Bold and aromatic with citrus notes.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-primary">$19.99</span>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Add to Cart</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+<div class="aspect-square overflow-hidden">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(2)" alt="Chamomile Herbal Tea" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Chamomile Herbal Tea</h3>
+<p class="text-gray-600 mb-4">Soothing and caffeine-free with gentle floral notes. Perfect for relaxation and evening enjoyment.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-primary">$16.99</span>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Add to Cart</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+<div class="aspect-square overflow-hidden">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(3)" alt="Tieguanyin Oolong Tea" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Tieguanyin Oolong Tea</h3>
+<p class="text-gray-600 mb-4">Semi-fermented tea with complex floral aroma and lingering sweet aftertaste from Fujian province.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-primary">$32.99</span>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Add to Cart</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+<div class="aspect-square overflow-hidden">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(4)" alt="Jasmine Green Tea" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Jasmine Green Tea</h3>
+<p class="text-gray-600 mb-4">Fragrant green tea scented with fresh jasmine blossoms. Light and aromatic with floral elegance.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-primary">$22.99</span>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Add to Cart</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-lg transition-shadow">
+<div class="aspect-square overflow-hidden">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(5)" alt="Rooibos Red Tea" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Rooibos Red Tea</h3>
+<p class="text-gray-600 mb-4">Naturally caffeine-free with sweet vanilla notes and rich antioxidants from South African red bush.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-primary">$18.99</span>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 transition-colors whitespace-nowrap">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tea Production Process -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Tea Production Process</h2>
+<p class="text-xl text-gray-600 max-w-2xl mx-auto">From garden to cup, we maintain the highest standards of quality through traditional methods and modern techniques</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(6)" alt="Tea Harvesting" class="w-full h-48 object-cover object-top rounded-lg">
+<div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg">1</div>
+</div>
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-plant-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Harvesting</h3>
+<p class="text-gray-600">Hand-picked at dawn when leaves contain optimal moisture and nutrients for the finest quality.</p>
+</div>
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(7)" alt="Tea Withering" class="w-full h-48 object-cover object-top rounded-lg">
+<div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg">2</div>
+</div>
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-sun-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Withering</h3>
+<p class="text-gray-600">Natural air-drying process that reduces moisture content and concentrates flavors in the tea leaves.</p>
+</div>
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(8)" alt="Tea Processing" class="w-full h-48 object-cover object-top rounded-lg">
+<div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg">3</div>
+</div>
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-settings-3-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Processing</h3>
+<p class="text-gray-600">Careful rolling and oxidation processes that develop the unique character and flavor profile of each tea type.</p>
+</div>
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(9)" alt="Tea Packaging" class="w-full h-48 object-cover object-top rounded-lg">
+<div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-lg">4</div>
+</div>
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-gift-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Packaging</h3>
+<p class="text-gray-600">Sealed in airtight packages to preserve freshness and deliver the perfect cup of tea to your doorstep.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Health Benefits of Premium Tea</h2>
+<p class="text-xl text-gray-600 max-w-2xl mx-auto">Discover the natural wellness benefits that come with every cup of our carefully selected teas</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(10)" alt="Rich in Antioxidants" class="w-full h-64 object-cover object-top rounded-lg">
+</div>
+<div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="ri-heart-pulse-line text-primary text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold text-gray-900 mb-4">Rich in Antioxidants</h3>
+<p class="text-gray-600 leading-relaxed">Our premium teas are packed with powerful antioxidants that help protect your cells from damage and support overall health and longevity.</p>
+</div>
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(11)" alt="Stress Relief" class="w-full h-64 object-cover object-top rounded-lg">
+</div>
+<div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="ri-leaf-line text-primary text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold text-gray-900 mb-4">Natural Stress Relief</h3>
+<p class="text-gray-600 leading-relaxed">The natural compounds in tea, especially L-theanine, promote relaxation and mental clarity while reducing stress and anxiety levels.</p>
+</div>
+<div class="text-center">
+<div class="relative mb-8">
+<img src="./TeaLeaf - Premium Tea &amp; Production_files/search-image(12)" alt="Boosts Metabolism" class="w-full h-64 object-cover object-top rounded-lg">
+</div>
+<div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="ri-flashlight-line text-primary text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold text-gray-900 mb-4">Boosts Metabolism</h3>
+<p class="text-gray-600 leading-relaxed">Regular tea consumption can help boost your metabolism naturally, supporting healthy weight management and increased energy levels throughout the day.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Subscription -->
+<section class="py-20 bg-primary">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-4xl font-bold text-white mb-4">Stay Updated with Tea Insights</h2>
+<p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">Subscribe to our newsletter for exclusive tea recipes, brewing tips, and special offers on premium tea collections</p>
+<div class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+<div id="toast-container"></div>
+<input type="email" id="newsletter-email" placeholder="Enter your email address" class="flex-1 px-4 py-3 rounded-lg border-none focus:outline-none focus:ring-2 focus:ring-white text-gray-900">
+<button id="subscribe-btn" class="px-8 py-3 !rounded-button font-semibold hover:bg-gray-100 transition-colors whitespace-nowrap bg-white text-primary">Subscribe</button>
+</div>
+<p class="text-white/70 text-sm mt-4">Join over 15,000 tea enthusiasts worldwide. Unsubscribe anytime.</p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<div class="font-[&#39;Pacifico&#39;] text-2xl text-secondary mb-4">TeaLeaf</div>
+<p class="text-gray-400 mb-6">Premium tea from garden to cup. We source the finest teas from renowned gardens worldwide to bring you exceptional quality and authentic flavors.</p>
+<div class="flex space-x-4">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-facebook-fill text-gray-400 hover:text-secondary cursor-pointer"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-twitter-fill text-gray-400 hover:text-secondary cursor-pointer"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-instagram-fill text-gray-400 hover:text-secondary cursor-pointer"></i>
+</div>
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-youtube-fill text-gray-400 hover:text-secondary cursor-pointer"></i>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+<ul class="space-y-2">
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">About Us</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Our Story</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Tea Gardens</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Brewing Guide</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Blog</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Customer Service</h3>
+<ul class="space-y-2">
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Contact Us</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Shipping Info</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Returns</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">FAQ</a></li>
+<li><a href="https://readdy.link/share/42bbf485588ebec656b044aa5f6297ac#" class="text-gray-400 hover:text-secondary">Size Guide</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Contact Info</h3>
+<div class="space-y-4">
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-line text-secondary"></i>
+</div>
+<span class="text-gray-400">+1 (555) 123-4567</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-line text-secondary"></i>
+</div>
+<span class="text-gray-400">info@tealeaf.com</span>
+</div>
+<div class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-1">
+<i class="ri-map-pin-line text-secondary"></i>
+</div>
+<span class="text-gray-400">123 Tea Garden Lane<br>San Francisco, CA 94102</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-400 text-sm">© 2024 TeaLeaf. All rights reserved.</p>
+<div class="flex items-center space-x-6 mt-4 md:mt-0">
+<span class="text-gray-400 text-sm">We Accept:</span>
+<div class="flex space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-visa-fill text-gray-400"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-mastercard-fill text-gray-400"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-paypal-fill text-gray-400"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-apple-fill text-gray-400"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script type="text/javascript" crossorigin="anonymous" src="https://us-assets.i.posthog.com/static/surveys.js?v=1.261.8"></script><script type="text/javascript" crossorigin="anonymous" src="./TeaLeaf - Premium Tea &amp; Production_files/config.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./TeaLeaf - Premium Tea &amp; Production_files/dead-clicks-autocapture.js.download"></script><script id="filter-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const filterButtons = document.querySelectorAll('section:nth-of-type(2) .flex.bg-white button');
+filterButtons.forEach(button => {
+button.addEventListener('click', function() {
+filterButtons.forEach(btn => {
+btn.classList.remove('bg-primary', 'text-white');
+btn.classList.add('text-gray-600');
+});
+this.classList.add('bg-primary', 'text-white');
+this.classList.remove('text-gray-600');
+});
+});
+});
+</script>
+<script id="cart-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const cartButtons = document.querySelectorAll('button:contains("Add to Cart")');
+const cartCount = document.querySelector('.bg-primary.text-white.text-xs');
+let count = 3;
+cartButtons.forEach(button => {
+if (button.textContent.includes('Add to Cart')) {
+button.addEventListener('click', function() {
+count++;
+cartCount.textContent = count;
+this.textContent = 'Added!';
+this.classList.add('bg-secondary');
+this.classList.remove('bg-primary');
+setTimeout(() => {
+this.textContent = 'Add to Cart';
+this.classList.remove('bg-secondary');
+this.classList.add('bg-primary');
+}, 1500);
+});
+}
+});
+});
+</script>
+<script id="newsletter-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const subscribeButton = document.getElementById('subscribe-btn');
+const emailInput = document.getElementById('newsletter-email');
+const toastContainer = document.getElementById('toast-container');
+
+function showToast(message, type) {
+  const toast = document.createElement('div');
+  toast.className = `fixed top-4 right-4 px-6 py-3 rounded-lg text-white transform transition-transform duration-300 z-50 ${type === 'success' ? 'bg-green-600' : 'bg-red-600'}`;
+  toast.textContent = message;
+  toast.style.transform = 'translateY(-100%)';
+  toastContainer.appendChild(toast);
+  
+  requestAnimationFrame(() => {
+    toast.style.transform = 'translateY(0)';
+  });
+
+  setTimeout(() => {
+    toast.style.transform = 'translateY(-100%)';
+    setTimeout(() => toast.remove(), 300);
+  }, 3000);
+}
+
+function validateEmail(email) {
+  const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  return re.test(email);
+}
+
+subscribeButton.addEventListener('click', function() {
+  const email = emailInput.value.trim();
+  
+  if (!email || !validateEmail(email)) {
+    emailInput.classList.add('ring-2', 'ring-red-500');
+    showToast('Please enter a valid email address', 'error');
+    setTimeout(() => {
+      emailInput.classList.remove('ring-2', 'ring-red-500');
+    }, 2000);
+    return;
+  }
+
+  this.textContent = 'Subscribed!';
+  this.classList.add('bg-green-600', 'text-white');
+  this.classList.remove('bg-white', 'text-primary');
+  emailInput.value = '';
+  showToast('Successfully subscribed! Welcome to TeaLeaf newsletter.', 'success');
+
+  setTimeout(() => {
+    this.textContent = 'Subscribe';
+    this.classList.remove('bg-green-600', 'text-white');
+    this.classList.add('bg-white', 'text-primary');
+  }, 2000);
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = '2B0NTbl04beT0Bq_NSk8eg';
+    window.host = 'readdy.ai';
+</script>
+<script src="./TeaLeaf - Premium Tea &amp; Production_files/share.js.download"></script>
+<div id="watermark" class="group" style="position: fixed; bottom: 48px; right: 46px; width: 184px; height: 39px; background-color: rgb(240, 240, 240); border-style: solid; border-width: 3px; border-radius: 12px; border-image-slice: 3; border-image-width: 3px; border-image-outset: 0; border-color: rgb(229, 231, 235); display: flex; align-items: center; justify-content: center; cursor: pointer;"><div class="designed-by" style="color: rgb(93, 93, 93); font-family: &quot;Secular One&quot;; font-size: 12px; line-height: 20px; font-weight: 400; padding-left: 12px;">Designed by</div><img src="./TeaLeaf - Premium Tea &amp; Production_files/watermark.png" style="width: 86px; margin-left: 0px;"></div></body></html>
